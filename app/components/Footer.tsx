@@ -68,7 +68,7 @@ export default function Footer() {
             <span className="text-white/30 text-xs font-bold tracking-widest uppercase">nutrition</span>
           </div>
           <p className="text-xs text-white/20 text-center">
-            © 2026 Pure Nutrition. Alle rechten voorbehouden.
+            © 2027 Pure Nutrition. Alle rechten voorbehouden.
           </p>
           <div className="flex items-center gap-4 text-xs text-white/30 font-medium">
             <span>Veilig betalen</span>
